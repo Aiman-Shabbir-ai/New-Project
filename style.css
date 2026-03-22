@@ -193,6 +193,7 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 50px;
+    margin-top: -50px;
 }
 
 .section-title {
@@ -309,15 +310,13 @@ header {
 
 .testimonial-section .slider-wrapper {
     overflow: hidden;
-    margin: 10px 20px 30px;
-    padding-bottom: 10px;
-    padding-bottom: 50px;
+    margin: 0 0 60px;
 }
 
 .testimonial-section .testimonial .user-image {
-    width: 150px;
-    height: 150px;
-    margin-bottom: 35px;
+    width: 130px;
+    height: 130px;
+    margin-bottom: 25px;
     object-fit: cover;
     border-radius: var(--border-radius-circle);
 }
@@ -332,12 +331,12 @@ header {
 
 .testimonial-section .testimonial .name {
     margin-bottom: 8px;
-    font-size: 15px;
+    font-size: 12px;
 }
 
 .testimonial-section .testimonial .feedback {
     line-height: 20px;
-    font-size: 12px;
+    font-size: 10px;
 }
 
 .testimonial-section .swiper-pagination-bullet {
@@ -349,7 +348,7 @@ header {
 
 .testimonial-section .swiper-pagination {
     position: relative;
-    margin-top: 80px;
+    margin-top: 25px;
 }
 
 .testimonial-section .section-title {
@@ -357,7 +356,7 @@ header {
 }
 
 .testimonial-section .swiper-slide-button {
-    margin-top: -70px;
+    margin-top: -30px;
     color: var(--secondary-color);
     transition: 0.3s ease;
     --swiper-navigation-size: 40px; 
@@ -404,7 +403,7 @@ header {
 }
 
 .contact-section {
-    padding: 30px 0 100px;
+    padding: 10px 0 100px;
     background-color: var(--light-pink-color);
 }
 
@@ -656,6 +655,10 @@ footer .policy-text .separator {
 
     .menu-image {
         max-width: 200px;
+    }
+
+    .testimonial-section .testimonial .name{
+        padding-top: 10px;
     }
 
     .gallery-section .item-list {
